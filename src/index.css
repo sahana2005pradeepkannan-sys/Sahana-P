@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --font-sans: "Poppins", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Playfair Display", Georgia, Cambria, serif;
+
+  /* Theme variables - default light */
+  --bg-app: #F8FAFC;
+  --bg-card: #FFFFFF;
+  --text-main: #1F2937;
+  --text-muted: #6B7280;
+  --border-color: #E5E7EB;
+
+  --color-primary: #4F46E5; /* Indigo */
+  --color-secondary: #06B6D4; /* Cyan */
+  --color-accent: #10B981; /* Emerald */
+  --color-success: #22C55E;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+}
+
+.dark {
+  --bg-app: #0F172A; /* Deep Slate 900 */
+  --bg-card: #1E293B; /* Slate 800 */
+  --text-main: #F8FAFC; /* Slate 50 */
+  --text-muted: #94A3B8; /* Slate 400 */
+  --border-color: #334155; /* Slate 700 */
+}
+
+@theme {
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --font-serif: var(--font-serif);
+
+  --color-brand-primary: var(--color-primary);
+  --color-brand-secondary: var(--color-secondary);
+  --color-brand-accent: var(--color-accent);
+  --color-brand-bg: var(--bg-app);
+  --color-brand-card: var(--bg-card);
+  --color-brand-text: var(--text-main);
+  --color-brand-muted: var(--text-muted);
+  --color-brand-border: var(--border-color);
+
+  --color-brand-success: var(--color-success);
+  --color-brand-warning: var(--color-warning);
+  --color-brand-error: var(--color-error);
+
+  /* Legacy mappings for backward compatibility */
+  --color-brand-orange: var(--color-primary);
+  --color-brand-dark: var(--text-main);
+  --color-brand-gray: var(--bg-card);
+}
+
+@utility neo-border {
+  border: 1px solid var(--border-color);
+  border-radius: 0.75rem;
+}
+
+@utility neo-border-2 {
+  border: 1px solid var(--border-color);
+  border-radius: 1rem;
+}
+
+@utility neo-shadow {
+  box-shadow: 0 4px 20px -2px rgba(99, 102, 241, 0.05), 0 2px 8px -1px rgba(99, 102, 241, 0.03);
+  border-radius: 1rem;
+  transition: all 0.2s ease-in-out;
+}
+
+@utility neo-shadow-sm {
+  box-shadow: 0 2px 10px -1px rgba(99, 102, 241, 0.03);
+  border-radius: 0.75rem;
+  transition: all 0.2s ease-in-out;
+}
+
+@utility neo-shadow-lg {
+  box-shadow: 0 10px 25px -3px rgba(99, 102, 241, 0.08);
+  border-radius: 1.5rem;
+  transition: all 0.2s ease-in-out;
+}
+

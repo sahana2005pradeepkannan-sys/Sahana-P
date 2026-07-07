@@ -1,0 +1,10 @@
+{
+  "name": "InterviewIQ",
+  "description": "An AI-powered interview preparation platform that helps students and professionals improve technical knowledge, communication skills, confidence, and interview performance through intelligent mock interviews powered by LangChain and Generative AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
